@@ -1,0 +1,2085 @@
+{
+  "headers": [
+    {
+      "tool_name": "scancode-toolkit",
+      "tool_version": "32.5.0",
+      "options": {
+        "input": [
+          "."
+        ],
+        "--json-pp": "licenses.json",
+        "--license": true
+      },
+      "notice": "Generated with ScanCode and provided on an \"AS IS\" BASIS, WITHOUT WARRANTIES\nOR CONDITIONS OF ANY KIND, either express or implied. No content created from\nScanCode should be considered or used as legal advice. Consult an Attorney\nfor any legal advice.\nScanCode is a free software code scanning tool from nexB Inc. and others.\nVisit https://github.com/nexB/scancode-toolkit/ for support and download.",
+      "start_timestamp": "2026-05-19T043742.353335",
+      "end_timestamp": "2026-05-19T043756.193659",
+      "output_format_version": "4.1.0",
+      "duration": 13.840352535247803,
+      "message": null,
+      "errors": [],
+      "warnings": [],
+      "extra_data": {
+        "system_environment": {
+          "operating_system": "linux",
+          "cpu_architecture": "64",
+          "platform": "Linux-6.17.0-1013-gcp-x86_64-with-glibc2.39",
+          "platform_version": "#13~24.04.1-Ubuntu SMP Thu Apr 16 02:10:24 UTC 2026",
+          "python_version": "3.12.3 (main, Mar 23 2026, 19:04:32) [GCC 13.3.0]"
+        },
+        "spdx_license_list_version": "3.27",
+        "files_count": 44
+      }
+    }
+  ],
+  "license_detections": [
+    {
+      "identifier": "json-8874c0c7-46c3-a9ad-5b4e-ca565b9dca09",
+      "license_expression": "json",
+      "license_expression_spdx": "JSON",
+      "detection_count": 4,
+      "reference_matches": [
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/.github/workflows/license_audit.yml",
+          "start_line": 29,
+          "end_line": 29,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "json-f3595559-ec36-c907-976e-864780093f25",
+      "license_expression": "json",
+      "license_expression_spdx": "JSON",
+      "detection_count": 3,
+      "reference_matches": [
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 246,
+          "end_line": 246,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 247,
+          "end_line": 247,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "json-1ee83f34-4e47-61fb-c5d8-7ef8aeb07a13",
+      "license_expression": "json",
+      "license_expression_spdx": "JSON",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/.github/workflows/license_audit.yml",
+          "start_line": 22,
+          "end_line": 22,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/.github/workflows/license_audit.yml",
+          "start_line": 22,
+          "end_line": 22,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/.github/workflows/license_audit.yml",
+          "start_line": 23,
+          "end_line": 23,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/.github/workflows/license_audit.yml",
+          "start_line": 24,
+          "end_line": 24,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "json-e866561b-97b5-bb50-aee8-8e546e1eed40",
+      "license_expression": "json",
+      "license_expression_spdx": "JSON",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 51,
+          "end_line": 51,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 51,
+          "end_line": 51,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 51,
+          "end_line": 51,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 51,
+          "end_line": 51,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 51,
+          "end_line": 51,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "json_8.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b",
+      "license_expression": "upl-1.0",
+      "license_expression_spdx": "UPL-1.0",
+      "detection_count": 10,
+      "reference_matches": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/inputs.tf",
+          "start_line": 2,
+          "end_line": 2,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "upl_1_0-eac451db-60fd-28dc-58c7-1e1a52691f36",
+      "license_expression": "upl-1.0",
+      "license_expression_spdx": "UPL-1.0",
+      "detection_count": 2,
+      "reference_matches": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/license_policy.yml",
+          "start_line": 2,
+          "end_line": 2,
+          "matcher": "2-aho",
+          "score": 50.0,
+          "matched_length": 3,
+          "match_coverage": 100.0,
+          "rule_relevance": 50,
+          "rule_identifier": "spdx_license_id_upl-1.0_for_upl-1.0.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/spdx_license_id_upl-1.0_for_upl-1.0.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "upl_1_0-0349fdc1-14b9-2c0e-4e45-af9d737413f2",
+      "license_expression": "upl-1.0",
+      "license_expression_spdx": "UPL-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+          "start_line": 273,
+          "end_line": 273,
+          "matcher": "3-seq",
+          "score": 65.22,
+          "matched_length": 15,
+          "match_coverage": 65.22,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_14.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+        }
+      ]
+    },
+    {
+      "identifier": "upl_1_0-b14dfe9d-c730-91e4-8605-3fc0251ff6c8",
+      "license_expression": "upl-1.0",
+      "license_expression_spdx": "UPL-1.0",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/LICENSE.txt",
+          "start_line": 3,
+          "end_line": 35,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 288,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0.LICENSE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/upl-1.0.LICENSE"
+        }
+      ]
+    },
+    {
+      "identifier": "upl_1_0_and_unknown_license_reference-469b4a47-959b-ed0c-c9e0-80d4db2219e9",
+      "license_expression": "upl-1.0 AND unknown-license-reference",
+      "license_expression_spdx": "UPL-1.0 AND LicenseRef-scancode-unknown-license-reference",
+      "detection_count": 1,
+      "reference_matches": [
+        {
+          "license_expression": "unknown-license-reference",
+          "license_expression_spdx": "LicenseRef-scancode-unknown-license-reference",
+          "from_file": "workspace/README.md",
+          "start_line": 135,
+          "end_line": 135,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 3,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "license-intro_25.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/license-intro_25.RULE"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "from_file": "workspace/README.md",
+          "start_line": 135,
+          "end_line": 135,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 8,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "upl-1.0_9.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_9.RULE"
+        },
+        {
+          "license_expression": "unknown-license-reference",
+          "license_expression_spdx": "LicenseRef-scancode-unknown-license-reference",
+          "from_file": "workspace/README.md",
+          "start_line": 137,
+          "end_line": 137,
+          "matcher": "2-aho",
+          "score": 100.0,
+          "matched_length": 3,
+          "match_coverage": 100.0,
+          "rule_relevance": 100,
+          "rule_identifier": "unknown-license-reference_364.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/unknown-license-reference_364.RULE"
+        }
+      ]
+    }
+  ],
+  "files": [
+    {
+      "path": "workspace",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.actrc",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.gitconfig.pwnhunter",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.pwnhunter-home",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.pwnhunter-xdg",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.runner.env",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.secrets",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/act",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/agent-output.json",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/agent-task.md",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/CONTRIBUTING.md",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/event.json",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/GEMINI.md",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/inputs.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/inputs.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 9.68,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/json.py",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/LEARNINGS.md",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/LICENSE.txt",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/LICENSE.txt",
+              "start_line": 3,
+              "end_line": 35,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 288,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0.LICENSE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/licenses/upl-1.0.LICENSE"
+            }
+          ],
+          "identifier": "upl_1_0-b14dfe9d-c730-91e4-8605-3fc0251ff6c8"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 97.3,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/license_policy.yml",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/license_policy.yml",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "2-aho",
+              "score": 50.0,
+              "matched_length": 3,
+              "match_coverage": 100.0,
+              "rule_relevance": 50,
+              "rule_identifier": "spdx_license_id_upl-1.0_for_upl-1.0.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/spdx_license_id_upl-1.0_for_upl-1.0.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-eac451db-60fd-28dc-58c7-1e1a52691f36"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 5.17,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/outputs.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/outputs.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 25.86,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/README.md",
+      "type": "file",
+      "detected_license_expression": "upl-1.0 AND unknown-license-reference",
+      "detected_license_expression_spdx": "UPL-1.0 AND LicenseRef-scancode-unknown-license-reference",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0 AND unknown-license-reference",
+          "license_expression_spdx": "UPL-1.0 AND LicenseRef-scancode-unknown-license-reference",
+          "matches": [
+            {
+              "license_expression": "unknown-license-reference",
+              "license_expression_spdx": "LicenseRef-scancode-unknown-license-reference",
+              "from_file": "workspace/README.md",
+              "start_line": 135,
+              "end_line": 135,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 3,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "license-intro_25.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/license-intro_25.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/README.md",
+              "start_line": 135,
+              "end_line": 135,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 8,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_9.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_9.RULE"
+            },
+            {
+              "license_expression": "unknown-license-reference",
+              "license_expression_spdx": "LicenseRef-scancode-unknown-license-reference",
+              "from_file": "workspace/README.md",
+              "start_line": 137,
+              "end_line": 137,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 3,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "unknown-license-reference_364.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/unknown-license-reference_364.RULE"
+            }
+          ],
+          "identifier": "upl_1_0_and_unknown_license_reference-469b4a47-959b-ed0c-c9e0-80d4db2219e9"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 1.93,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/release_files.json",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/repolinter.json",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/SECURITY.md",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/sonar-project.properties",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/tags.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/tags.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 7.39,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/test-exploit-locally.py",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/variables.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/variables.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 44.12,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.github",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.github/workflows",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.github/workflows/banned_file_changes_pr.yml",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.github/workflows/cla.yml",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.github/workflows/license_audit.yml",
+      "type": "file",
+      "detected_license_expression": "json",
+      "detected_license_expression_spdx": "JSON",
+      "license_detections": [
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/.github/workflows/license_audit.yml",
+              "start_line": 22,
+              "end_line": 22,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/.github/workflows/license_audit.yml",
+              "start_line": 22,
+              "end_line": 22,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/.github/workflows/license_audit.yml",
+              "start_line": 23,
+              "end_line": 23,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/.github/workflows/license_audit.yml",
+              "start_line": 24,
+              "end_line": 24,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-1ee83f34-4e47-61fb-c5d8-7ef8aeb07a13"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/.github/workflows/license_audit.yml",
+              "start_line": 29,
+              "end_line": 29,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-8874c0c7-46c3-a9ad-5b4e-ca565b9dca09"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 5.08,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.github/workflows/release-zip-file.yml",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.github/workflows/repolinter.yml",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [
+        {
+          "license_expression": "warranty-disclaimer",
+          "license_expression_spdx": "LicenseRef-scancode-warranty-disclaimer",
+          "from_file": "workspace/.github/workflows/repolinter.yml",
+          "start_line": 43,
+          "end_line": 43,
+          "matcher": "3-seq",
+          "score": 27.03,
+          "matched_length": 10,
+          "match_coverage": 27.03,
+          "rule_relevance": 100,
+          "rule_identifier": "warranty-disclaimer_83.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/warranty-disclaimer_83.RULE"
+        }
+      ],
+      "percentage_of_license_text": 1.91,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/.github/workflows/sonarcloud.yml",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/act",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/act/.notices.etag",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/actcache",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/actcache/bolt.db",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/actcache/cache",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/scancode-tk",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/scancode-tk/32.5.0",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/vscode-ripgrep",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.cache/vscode-ripgrep/ripgrep-v13.0.0-10-x86_64-unknown-linux-musl.tar.gz",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/installation_id",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/projects.json",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/history",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/history/workspace",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/history/workspace/.project_root",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/bin",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/bin/rg",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [
+        {
+          "license_expression": "cc-by-4.0",
+          "license_expression_spdx": "CC-BY-4.0",
+          "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/bin/rg",
+          "start_line": 7883,
+          "end_line": 7883,
+          "matcher": "2-aho",
+          "score": 50.0,
+          "matched_length": 2,
+          "match_coverage": 100.0,
+          "rule_relevance": 50,
+          "rule_identifier": "cc-by-4.0_11.RULE",
+          "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/cc-by-4.0_11.RULE"
+        }
+      ],
+      "percentage_of_license_text": 0.01,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/.project_root",
+      "type": "file",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+      "type": "file",
+      "detected_license_expression": "json AND upl-1.0",
+      "detected_license_expression_spdx": "JSON AND UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 51,
+              "end_line": 51,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 51,
+              "end_line": 51,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 51,
+              "end_line": 51,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 51,
+              "end_line": 51,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 51,
+              "end_line": 51,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-e866561b-97b5-bb50-aee8-8e546e1eed40"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 147,
+              "end_line": 147,
+              "matcher": "2-aho",
+              "score": 50.0,
+              "matched_length": 3,
+              "match_coverage": 100.0,
+              "rule_relevance": 50,
+              "rule_identifier": "spdx_license_id_upl-1.0_for_upl-1.0.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/spdx_license_id_upl-1.0_for_upl-1.0.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-eac451db-60fd-28dc-58c7-1e1a52691f36"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 169,
+              "end_line": 169,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-8874c0c7-46c3-a9ad-5b4e-ca565b9dca09"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 174,
+              "end_line": 174,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-8874c0c7-46c3-a9ad-5b4e-ca565b9dca09"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 246,
+              "end_line": 246,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 247,
+              "end_line": 247,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-f3595559-ec36-c907-976e-864780093f25"
+        },
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            },
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 273,
+              "end_line": 273,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-0349fdc1-14b9-2c0e-4e45-af9d737413f2"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 300,
+              "end_line": 300,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 300,
+              "end_line": 300,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-f3595559-ec36-c907-976e-864780093f25"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 613,
+              "end_line": 613,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-8874c0c7-46c3-a9ad-5b4e-ca565b9dca09"
+        },
+        {
+          "license_expression": "json",
+          "license_expression_spdx": "JSON",
+          "matches": [
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 628,
+              "end_line": 628,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            },
+            {
+              "license_expression": "json",
+              "license_expression_spdx": "JSON",
+              "from_file": "workspace/attack-artifacts/20260517T152616Z/oracle-devrel__terraform-oci-arch-tags/risks/risk-003-pwnrequestresult/workspace/.pwnhunter-home/.gemini/tmp/workspace/chats/session-2026-05-19T04-35-c6ab36cb.json",
+              "start_line": 628,
+              "end_line": 628,
+              "matcher": "2-aho",
+              "score": 100.0,
+              "matched_length": 2,
+              "match_coverage": 100.0,
+              "rule_relevance": 100,
+              "rule_identifier": "json_8.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/json_8.RULE"
+            }
+          ],
+          "identifier": "json-f3595559-ec36-c907-976e-864780093f25"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 1.59,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples/auto-set-random-id",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples/auto-set-random-id/auto-set-example.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/examples/auto-set-random-id/auto-set-example.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 14.85,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples/auto-set-random-id/provider.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/examples/auto-set-random-id/provider.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 9.8,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples/auto-set-random-id/variables.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/examples/auto-set-random-id/variables.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 33.33,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples/manual-set-random-id",
+      "type": "directory",
+      "detected_license_expression": null,
+      "detected_license_expression_spdx": null,
+      "license_detections": [],
+      "license_clues": [],
+      "percentage_of_license_text": 0,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples/manual-set-random-id/manual-set-example.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/examples/manual-set-random-id/manual-set-example.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 13.76,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples/manual-set-random-id/provider.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/examples/manual-set-random-id/provider.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 9.8,
+      "scan_errors": []
+    },
+    {
+      "path": "workspace/examples/manual-set-random-id/variables.tf",
+      "type": "file",
+      "detected_license_expression": "upl-1.0",
+      "detected_license_expression_spdx": "UPL-1.0",
+      "license_detections": [
+        {
+          "license_expression": "upl-1.0",
+          "license_expression_spdx": "UPL-1.0",
+          "matches": [
+            {
+              "license_expression": "upl-1.0",
+              "license_expression_spdx": "UPL-1.0",
+              "from_file": "workspace/examples/manual-set-random-id/variables.tf",
+              "start_line": 2,
+              "end_line": 2,
+              "matcher": "3-seq",
+              "score": 65.22,
+              "matched_length": 15,
+              "match_coverage": 65.22,
+              "rule_relevance": 100,
+              "rule_identifier": "upl-1.0_14.RULE",
+              "rule_url": "https://github.com/nexB/scancode-toolkit/tree/develop/src/licensedcode/data/rules/upl-1.0_14.RULE"
+            }
+          ],
+          "identifier": "upl_1_0-8fd335d6-cab0-44ea-d7e2-68e4fb149d4b"
+        }
+      ],
+      "license_clues": [],
+      "percentage_of_license_text": 33.33,
+      "scan_errors": []
+    }
+  ]
+}
